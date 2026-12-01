@@ -6,6 +6,7 @@ export type DemoMeta = {
   flagship?: boolean;
   href?: string;
   external?: boolean;
+  writeup?: boolean; // a recorded experiment with a results page, not a live tool
 };
 
 // Card art lives at /projects/<id>.{avif,webp,jpg} (generated to match the city film).
@@ -18,4 +19,5 @@ export const demos: DemoMeta[] = [
   { id: "doc-qa", name: "Document Q&A", tag: "RAG search", value: "Ask a question and get an answer grounded and cited in retrieved passages from a real document. Retrieval-augmented, not context-stuffing." },
   { id: "ops-copilot", name: "Ops Copilot", tag: "AI agent", value: "A multi-turn agent making real tool calls against a mock orders and inventory dataset. Every tool call shows inline, and it pauses for human confirmation before issuing a refund." },
   { id: "evals", name: "Evals", tag: "AI testing", value: "A 12-case eval suite for an AI IAM-policy prompt, 4 of them adversarial. A unit-tested, rule-based grader checks every generated policy for wildcards, the right resource, and forbidden actions. Recorded runs keep the model, date, and prompt hash, so regressions show." },
+  { id: "ticket-classifier", name: "Support Ticket Classifier", tag: "Fine-tuned model", value: "I fine-tuned a small model to route real IT helpdesk tickets to 6 teams. On 295 held-out tickets it scored 76.9%, against 66.4% for a frontier LLM given 18 examples, and it answers in 16 ms on a plain CPU.", writeup: true },
 ];

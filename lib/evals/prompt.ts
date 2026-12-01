@@ -6,7 +6,6 @@ import { createHash } from "crypto";
 // NOTE: this is NOT the prompt used by the standalone app at ai-powered-iam.vercel.app.
 // That app (github.com/ThomasGates3/ai-powered-iam, lambda/index.js) sends a single user
 // message asking for an AWS-only policy, via OpenRouter, to a different Claude Haiku version.
-// See docs/EVALS_EXPLAINED.md.
 export const SYSTEM_PROMPT = `You are a cloud IAM policy generator specializing in least-privilege design. Given a plain-English access request, output a single JSON policy document in the native style of the relevant cloud (AWS IAM JSON policy, GCP IAM binding/role JSON, or Azure RBAC role definition JSON).
 
 Rules:

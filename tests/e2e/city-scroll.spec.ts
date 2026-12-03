@@ -74,13 +74,13 @@ test("stopping between stops glides to the next card", async ({ page }) => {
   expect(op).toBeGreaterThan(0.95);
 });
 
-test("project cards: six glass cards with art, a tag, and real Try it links", async ({ page }) => {
+test("project cards: seven glass cards with art, a tag, and real Try it links", async ({ page }) => {
   await page.goto("/");
   const expected: Record<string, string> = {
     "iam-policy-generator": "Cloud security", "product-contextualizer": "Image generation", "speed-to-lead": "Lead qualification",
-    "doc-qa": "RAG search", "ops-copilot": "AI agent", evals: "AI testing",
+    "doc-qa": "RAG search", "ops-copilot": "AI agent", evals: "AI testing", "ticket-classifier": "Fine-tuned model",
   };
-  await expect(page.locator(".lobby-card")).toHaveCount(6);
+  await expect(page.locator(".lobby-card")).toHaveCount(7);
   for (const [id, tag] of Object.entries(expected)) {
     await expect(page.getByTestId(`card-${id}`)).toContainText(tag);
     expect(await page.getByTestId(`card-${id}`).locator("img").evaluate((i: HTMLImageElement) => i.currentSrc || i.src)).toContain(`/projects/${id}.`);
@@ -89,7 +89,7 @@ test("project cards: six glass cards with art, a tag, and real Try it links", as
     if (href.startsWith("http")) await expect(a).toHaveAttribute("target", "_blank");
     else expect(href).toBe(`/tools/${id}`);
   }
-  for (const id of ["doc-qa", "ops-copilot", "evals"]) await expect(page.locator(`#${id}`)).toHaveCount(1);
+  for (const id of ["doc-qa", "ops-copilot", "evals", "ticket-classifier"]) await expect(page.locator(`#${id}`)).toHaveCount(1);
 });
 
 test("400x800: readable nav, Try it under the copy", async ({ page }) => {

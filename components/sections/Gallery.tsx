@@ -102,7 +102,7 @@ export function Gallery() {
           <SectionHeading
             eyebrow="Projects"
             title="Working AI tools you can use right now."
-            sub="Live projects, not screenshots. Two are standalone production apps. The four hosted here are free to try and rate-limited, and if you hit a limit you get a saved example instead of an error."
+            sub="Live projects, not screenshots. Two are standalone production apps. The four hosted here are free to try and rate-limited, and if you hit a limit you get a saved example instead of an error. The last one is a model I trained and measured, with the full results."
           />
           <MotionConfig reducedMotion="user">
             <Stagger className="grid gap-5 md:grid-cols-2 xl:grid-cols-3">
@@ -116,7 +116,7 @@ export function Gallery() {
                     </picture>
                     <div className="flex items-center gap-2.5 font-mono text-[11px] uppercase tracking-wider">
                       <Badge tone="accent">{d.tag}</Badge>
-                      <span className="text-[color:var(--cs-steel)]">{d.external ? "External app ↗" : "Live"}</span>
+                      <span className="text-[color:var(--cs-steel)]">{d.external ? "External app ↗" : d.writeup ? "Results" : "Live"}</span>
                     </div>
                     <h3 className="font-display text-xl leading-tight text-[color:var(--cs-text)]">{d.name}</h3>
                     <p className="text-[15px] leading-[1.55] text-[color:var(--cs-silver)]">{d.value}</p>
@@ -127,7 +127,7 @@ export function Gallery() {
                         data-testid={`try-${d.id}`}
                         {...(d.external ? { target: "_blank", rel: "noopener noreferrer" } : {})}
                       >
-                        Try it {d.external ? <ExternalLink className="h-3.5 w-3.5" aria-hidden /> : <span aria-hidden>→</span>}
+                        {d.writeup ? "See results" : "Try it"} {d.external ? <ExternalLink className="h-3.5 w-3.5" aria-hidden /> : <span aria-hidden>→</span>}
                         {d.external && <span className="sr-only">(opens in a new tab)</span>}
                       </Link>
                     </div>

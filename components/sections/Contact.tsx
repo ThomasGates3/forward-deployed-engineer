@@ -8,9 +8,8 @@ export const EMAIL_HREF = "mailto:thomasthethird3@gmail.com";
 export function Contact() {
   return (
     <section id="contact" className="container-x py-20 md:py-32">
-      <div className="rounded-3xl border border-edge bg-surface/60 p-10 shadow-card md:p-16">
+      <div className="rounded-3xl border border-edge p-10 md:p-16">
         <SectionHeading
-          eyebrow="Contact"
           title="Let's put AI into your production."
           sub="Hiring a Forward Deployed Engineer? I'd like to hear about the role. Have a workflow you want AI to take off your team's plate? Send me a note and we'll set up a short intro. The tools above are the fastest way to see how I work."
         />

@@ -5,11 +5,11 @@ const config: Config = {
   theme: {
     extend: {
       colors: {
-        ink: "#0B0C0E",
-        surface: "#131417",
-        edge: "#26282E",
-        cream: "#ECE7DF",
-        muted: "#B5B1A9",
+        ink: "#000000",
+        surface: "#0A0A0B",
+        edge: "rgb(255 255 255 / 0.12)",
+        cream: "#F4F6F8",
+        muted: "#A3A8AF",
         accent: { DEFAULT: "#22D3EE", soft: "#67E8F9", dim: "#0E7490" },
       },
       fontFamily: {
@@ -22,8 +22,8 @@ const config: Config = {
         section: ["clamp(1.8rem,3.5vw,2.75rem)", { lineHeight: "1.05", letterSpacing: "-0.02em" }],
       },
       boxShadow: {
-        glow: "0 0 0 1px rgba(34,211,238,0.25), 0 8px 40px -12px rgba(34,211,238,0.35)",
-        card: "0 1px 0 0 rgba(255,255,255,0.04) inset, 0 20px 50px -30px rgba(0,0,0,0.8)",
+        glow: "none",
+        card: "none",
       },
     },
   },

@@ -20,7 +20,6 @@ export default function Page() {
         </Link>
 
         <header className="mt-8 max-w-3xl">
-          <p className="eyebrow mb-3">Retrieval-augmented generation</p>
           <h1 className="font-display text-section text-cream">
             Document Q&A, <span className="text-accent">grounded in citations</span>
           </h1>

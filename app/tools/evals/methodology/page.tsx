@@ -83,7 +83,6 @@ export default function Page() {
         </Link>
 
         <header className="mt-8 max-w-2xl">
-          <p className="eyebrow mb-3 font-mono text-[11px] uppercase tracking-wider text-accent">Methodology</p>
           <h1 className="font-display text-section text-cream">How the IAM policy suite is graded</h1>
           <p className="mt-4 text-muted">
             What is tested, how a pass is decided, why the grader is code rather than a model, and where it falls short.

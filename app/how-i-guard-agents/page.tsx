@@ -86,7 +86,6 @@ export default function Page() {
         </Link>
 
         <header className="mt-8 max-w-2xl">
-          <p className="eyebrow mb-3 font-mono text-[11px] uppercase tracking-wider text-accent">Guardrails</p>
           <h1 className="font-display text-section text-cream">How I guard the AI on this site</h1>
           <p className="mt-4 text-muted">
             Every live AI tool here is open to anyone on the internet and spends real money per call. These are the

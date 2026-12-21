@@ -2,14 +2,14 @@
 import { describe, it, expect } from "vitest";
 import { EVAL_CASES } from "@/lib/evals/cases";
 import { demos } from "@/content/gallery";
-import { stages } from "@/content/city-scroll";
+import { proof } from "@/content/site";
 
 const total = EVAL_CASES.length;
 const adversarial = EVAL_CASES.filter((c) => c.category === "adversarial").length;
 
 describe("eval copy matches the suite", () => {
   const card = demos.find((d) => d.id === "evals")!.value;
-  const hud = JSON.stringify(stages);
+  const hud = JSON.stringify(proof);
   it("gallery card states the real case counts", () => {
     expect(card).toContain(`${total}-case`);
     expect(card).toContain(`${adversarial} of them adversarial`);

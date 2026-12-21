@@ -81,7 +81,6 @@ export default function Page() {
         </Link>
 
         <header className="mt-8 max-w-2xl">
-          <p className="eyebrow mb-3 font-mono text-[11px] uppercase tracking-wider text-accent">Fine-tuning experiment</p>
           <h1 className="font-display text-section text-cream">Train a small model, or call a big one?</h1>
           <p className="mt-4 text-muted">
             A helpdesk gets free-text tickets and someone has to decide which team handles each one. I fine-tuned a small

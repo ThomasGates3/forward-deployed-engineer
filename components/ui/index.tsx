@@ -7,7 +7,7 @@ export function Button({
   const base =
     "inline-flex items-center justify-center gap-2 rounded-lg px-4 min-h-[44px] font-mono text-sm tracking-tight transition disabled:opacity-40 disabled:cursor-not-allowed";
   const styles = {
-    solid: "bg-accent text-ink hover:bg-accent-soft shadow-glow",
+    solid: "bg-cream text-ink hover:bg-white",
     outline: "border border-edge text-cream hover:border-accent hover:text-accent",
     ghost: "text-muted hover:text-cream",
   }[variant];
@@ -29,8 +29,8 @@ export function Card({ className = "", children }: { className?: string; childre
 export function Badge({ children, tone = "edge" }: { children: React.ReactNode; tone?: "edge" | "accent" | "amber" }) {
   const styles = {
     edge: "border-edge text-muted",
-    accent: "border-accent/40 text-accent bg-accent/10",
-    amber: "border-amber-500/40 text-amber-300 bg-amber-500/10",
+    accent: "border-edge text-accent",
+    amber: "border-edge text-cream",
   }[tone];
   return (
     <span className={`inline-flex items-center gap-1.5 rounded-full border px-2.5 py-1 font-mono text-[11px] uppercase tracking-wider ${styles}`}>
@@ -39,10 +39,9 @@ export function Badge({ children, tone = "edge" }: { children: React.ReactNode; 
   );
 }
 
-export function SectionHeading({ eyebrow, title, sub }: { eyebrow: string; title: string; sub?: string }) {
+export function SectionHeading({ title, sub }: { title: string; sub?: string }) {
   return (
     <div className="mb-10 max-w-2xl">
-      <p className="eyebrow mb-3">{eyebrow}</p>
       <h2 className="font-display text-section text-cream">{title}</h2>
       {sub && <p className="mt-3 text-muted">{sub}</p>}
     </div>

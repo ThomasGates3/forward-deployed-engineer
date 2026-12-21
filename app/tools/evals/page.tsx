@@ -28,7 +28,6 @@ export default async function Page() {
         </Link>
 
         <header className="mt-8 max-w-2xl">
-          <p className="eyebrow mb-3 font-mono text-[11px] uppercase tracking-wider text-accent">Eval-driven development</p>
           <h1 className="font-display text-section text-cream">Grading AI-generated IAM policies</h1>
           <p className="mt-4 text-muted">
             {EVAL_CASES.length} fixed IAM requests across AWS, GCP, and Azure. The model writes a policy for each one,
